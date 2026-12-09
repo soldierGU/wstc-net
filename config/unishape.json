@@ -1,0 +1,9 @@
+{
+  "commit": "da8d02e4c2b3b7e27b706fbd0e1797f8c4d3d321",
+  "repository": "https://github.com/ZLiu21/UniShape",
+  "files": {
+    "models/networks.py": "435ca1bf92ce41c937861cbc316c5e0bd17bde5194cc73d99bafc6c6caaf196f",
+    "models/unishapemodel_finetune.py": "97b5759e44809eed0c2226f3a21694af0980c18351bb1c46d7555f63390267a9",
+    "pretrained_model_ckpt/unishape_checkpoint_finetune.pth": "1a908b6bf9b7cd1b90c393514d069cb5e9f018cd2af189727a244f1e41eb65df"
+  }
+}

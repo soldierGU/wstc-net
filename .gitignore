@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+data/
+vendor/
+pretrained/
+*.wav
+*.pth
+*.pt
+!checkpoints/
+!checkpoints/**/*.pt
