@@ -1,5 +1,9 @@
 # WSTC-Net
 
+This repository contains the code and trained checkpoints for the paper *Acoustic Pipeline Leak Detection Under Background Interference via Spectral Token Correction*.
+
+**Manuscript status:** Submitted to *Advanced Engineering Informatics* (AEI).
+
 Waveform-Spectral Token Correction Network for acoustic pipeline leak detection. WSTC-Net adds learned temporal-spectral corrections to shape-aware waveform tokens before shared encoding. This research package contains the six frozen experiment settings and all 30 selected WSTC-Net checkpoints used for comparison.
 
 ## Setup
